@@ -1,0 +1,38 @@
+
+   {
+      "label": "lock",
+      "action": "hyprlock",
+      "text": "Lock (L)",
+      "keybind": "l",
+
+    }
+    {
+      "label": "suspend",
+      "action": "systemctl suspend",
+      "text": "Suspend (U)",
+      "keybind": "u",
+
+    }
+    {
+      "label": "shutdown",
+      "action": "systemctl poweroff",
+      "text": "Shutdown (S)",
+      "keybind": "s",
+    }
+    {
+      "label": "logout",
+      "action": "hyprctl dispatch exit",
+      "text": "Logout (E)",
+      "keybind": "e",    }
+    {
+      "label": "windows",
+      "action": "systemctl hibernate",
+      "text": "Windows (W)",
+      "keybind": "w",
+    }
+    {
+      "label": "reboot",
+      "action": "systemctl reboot",
+      "text": "Reboot (R)",
+      "keybind": "r",
+    }

@@ -20,18 +20,20 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # export SYSTEMD_PAGER=
 
 
-alias upD='paru -Syu --sudoloop'
-alias pacman='sudo pacman'
+alias upd='pacman -Syu --sudoloop'
+alias pac='sudo pacman'
 # PARU
 alias pi='paru -S'
 alias pr='paru -R'
 alias py='paru --noconfirm -S'
+alias pu='paru -Syu --sudoloop'
+
 # alias pry='paru -Ry'
 # YAY
 alias yi='yay -S'
 alias yr='yay -R'
 alias yy='yay --noconfirm -S'
-alias y='yay'
+alias yu='yay -Syu --sudoloop'
 
 alias ff='fastfetch'
 alias nf='neofetch'

@@ -1,0 +1,160 @@
+# driftwm — personal config (symlink to ~/.config/driftwm/config.toml)
+# ln -sf ~/.config/driftwm/config.toml ~/.config/driftwm/config.toml
+
+autostart = [
+    # "waybar -c ~/.config/drift/waybar/taskbar.jsonc -s ~/.config/drift/waybar/taskbar.css",
+    "waybar",
+    "~/.con",
+    "fig/driftwm/widgets/launch.sh",
+    "eval $(gnome-keyring-daemon --start --components=secrets,ssh) && systemctl --user import-environment SSH_AUTH_SOCK GNOME_KEYRING_CONTROL && dbus-update-activation-environment SSH_AUTH_SOCK GNOME_KEYRING_CONTROL",
+    "/usr/libexec/polkit-gnome-authentication-agent-1",
+    "posd -o v -p left -t 2 ",
+    "swaync",
+     "sleep 1 && waybar -c ~/.config/driftwm/waybar/tray.jsonc -s ~/.config/drift/waybar/tray.css",
+     # "vorta -d",
+     "~/.config/driftwm/scripts/battery_notify.sh",
+     # "swayidle -w timeout 300 'brightnessctl -s set 10%' resume 'brightnessctl -r' timeout 330 '~/.config/driftwm/scripts/lock.sh' timeout 600 'systemctl suspend' before-sleep '~/.config/driftwm/scripts/lock.sh'",
+]
+# focus_follows_mouse = true
+
+
+[env]
+QT_QPA_PLATFORMTHEME = "qt6ct"
+QT_WAYLAND_DISABLE_WINDOWDECORATION = "1"
+
+[snap]
+enabled = true               # magnetic edge snapping during window drag
+gap = 12.0                   # gap between snapped windows (canvas px)
+distance = 24.0              # activation threshold (screen px from edge)
+break_force = 32.0           # screen px past snap to break free
+
+[input.keyboard]
+layout = "gb"
+options = "grp:win_space_toggle"
+
+[cursor]
+theme = "elementary"
+
+[decorations]
+bg_color = "#FDF6E3"
+fg_color = "#5C6A72"
+
+[background]
+# shader_path = "~/.config/driftwm/wallpapers/pink_cloud.glsl"
+
+[output.outline]
+color="#FDF6E3"
+
+[keybindings]
+"mod+grave" = "exec foot"
+"mod+space" = "exec dmenu"
+"mod+shift+q" = "close-window"
+"mod+l" = "spawn ~/.config/driftwm/scripts/lock.sh"
+"mod+n" = "spawn swaync-client -t"
+# swayosd instead of default wpctl/brightnessctl
+"XF86AudioRaiseVolume" = "spawn swayosd-client --output-volume raise"
+"XF86AudioLowerVolume" = "spawn swayosd-client --output-volume lower"
+"XF86AudioMute" = "spawn swayosd-client --output-volume mute-toggle"
+"XF86MonBrightnessUp" = "spawn swayosd-client --brightness raise"
+"XF86MonBrightnessDown" = "spawn swayosd-client --brightness lower"
+"mod+s" = "exec ~/.config/driftwm/scripts/window-search.sh"
+
+[[outputs]]
+name = "HDMI-A-1"
+transform = "90"
+
+# Dashboard widgets — positioned around origin for home view (1920x1080)
+
+[[window_rules]]
+app_id = "drift-clock"
+position = [-93, 205]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-stats"
+position = [-93, 0]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-canvas"
+position = [-129, -185]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-layout"
+position = [42, -185]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-calendar"
+position = [186, 0]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-weather"
+position = [186, 205]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-notif"
+position = [190, -185]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-power"
+position = [274, -259]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "drift-power-menu"
+position = [274, -370]
+widget = true
+decoration = "server"
+
+[[window_rules]]
+app_id = "waybar"
+position = [-289, 21]
+widget = true
+decoration = "none"
+
+[[window_rules]]
+app_id = "waybar"
+position = [126, -259]
+widget = true
+decoration = "none"
+
+# Cosmic settings: hide winit window helper and apply fixed window size
+[[window_rules]]
+title = "winit window"
+widget = true
+
+[[window_rules]]
+app_id = "com.system76.CosmicSettings"
+size=[500, 725]
+
+# Server side decoration
+[[window_rules]]
+app_id = "org.telegram.desktop"
+decoration = "server"
+
+# Blur notifications
+[[window_rules]]
+app_id = "swaync-control-center"
+blur = true
+
+[[window_rules]]
+app_id = "swaync-notification-window"
+blur = true
+
+[[window_rules]]
+app_id = "Alacritty"
+opacity = 0.8
+blur = true

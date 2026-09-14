@@ -1,0 +1,78 @@
+#posd {
+  background: transparent;
+  color: alpha(white, 1);
+}
+
+#posd .box_layout {
+  background: alpha(@theme_bg_color, 0.4);
+  border-radius: 10px;
+  border: 0px solid @borders;
+  margin: 10px;
+}
+
+#posd label {
+  color: alpha(white, 1);
+  font-size: 14px;
+  /*font-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);*/
+}
+
+/* Scale */
+#posd scale {
+  padding: 0px;
+  border-radius: 20px;
+  min-height: 5px;
+  min-width: 5px;
+}
+#posd scale trough {
+  background: alpha(#2fc3aa, 0.3);
+  min-height: 5px;
+  border: 1px solid @borders;
+  min-width: 5px;
+  padding: 0px;
+  border-radius: 4px;
+}
+#posd scale.horizontal highlight {
+  min-height: 10px;
+  min-width: 5px;
+  border: 0px solid @borders;
+  background: alpha(@theme_fg_color, 1);
+  margin: 0px;
+  border-radius: 4px;
+}
+
+/*#posd.muted scale.horizontal highlight {
+    min-height: 10px;
+    min-width: 5px;
+    background: alpha(@theme_fg_color, 0);
+    margin: 0px;
+    border-radius: 4px;
+}*/
+
+#posd scale highlight {
+  border-radius: 4px;
+  min-height: 5px;
+  min-width: 12px;
+  border: 0px solid @borders;
+  background: alpha(#2fc3eb, 1);
+  margin: 0px;
+}
+
+#posd scale slider {
+  margin: 0px;
+  background: transparent;
+  min-height: 5px;
+  min-width: 5px;
+  box-shadow: none;
+  padding: 5px;
+  opacity: 0;
+}
+
+/* Levels */
+#posd .muted {
+}
+#posd .low {
+}
+#posd .medium {
+}
+#posd .high {
+}

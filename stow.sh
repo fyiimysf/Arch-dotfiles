@@ -6,7 +6,7 @@ for dir in */; do
     if [[ -d "$package" ]]; then
         #if [ ! "$package" = "setup.sh" ]&[ ! "$package" = "README.md" ]&[ ! "$package" = ".gitattributes" ]&[ ! "$package" = ".gitignore" ]&[ ! "$package" = "LICENSE" ]&[ ! "$package" = ".git" ]; then
          echo "Stowing $package..."
-         stow -Rv -t '../../' "$package"
+         stow -Rv -t '~/' "$package"
 	#fi
     fi
 done

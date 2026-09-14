@@ -20,8 +20,8 @@
 set -e  # Exit on error
 
 # Configuration
-REPO_URL="https://github.com/fyiimysf/Mango-arch-dotfiles.git" 
-DOTFILES_DIR="$HOME/Mango-arch-dotfiles"
+REPO_URL="https://github.com/fyiimysf/Arch-dotfiles.git"
+DOTFILES_DIR="$HOME/Arch-dotfiles"
 
 # Colors for output
 RED='\033[0;31m'
@@ -29,17 +29,34 @@ GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
+# echo -e "${YELLOW}
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+# ░░█▄█░█▀█░█▀█░█▀▀░█▀█░░░█▀▄░█▀█░▀█▀░█▀▀░▀█▀░█░░░█▀▀░█▀▀░░
+# ░░█░█░█▀█░█░█░█░█░█░█░░░█░█░█░█░░█░░█▀▀░░█░░█░░░█▀▀░▀▀█░░
+# ░░▀░▀░▀░▀░▀░▀░▀▀▀░▀▀▀░░░▀▀░░▀▀▀░░▀░░▀░░░▀▀▀░▀▀▀░▀▀▀░▀▀▀░░
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+# ░░░░░░░░█▀▄░█░█░░░░░█▀▀░█░█░▀█▀░▀█▀░█▄█░█░█░█▀▀░█▀▀░░░░░░
+# ░░░░░░░░█▀▄░░█░░░░░░█▀▀░░█░░░█░░░█░░█░█░░█░░▀▀█░█▀▀░░░░░░
+# ░░░░░░░░▀▀░░░▀░░░░░░▀░░░░▀░░▀▀▀░▀▀▀░▀░▀░░▀░░▀▀▀░▀░░░░░░░░
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+# ${NC}"
 echo -e "${YELLOW}
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░░█▄█░█▀█░█▀█░█▀▀░█▀█░░░█▀▄░█▀█░▀█▀░█▀▀░▀█▀░█░░░█▀▀░█▀▀░░
-░░█░█░█▀█░█░█░█░█░█░█░░░█░█░█░█░░█░░█▀▀░░█░░█░░░█▀▀░▀▀█░░
-░░▀░▀░▀░▀░▀░▀░▀▀▀░▀▀▀░░░▀▀░░▀▀▀░░▀░░▀░░░▀▀▀░▀▀▀░▀▀▀░▀▀▀░░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░░░░░░░░█▀▄░█░█░░░░░█▀▀░█░█░▀█▀░▀█▀░█▄█░█░█░█▀▀░█▀▀░░░░░░
-░░░░░░░░█▀▄░░█░░░░░░█▀▀░░█░░░█░░░█░░█░█░░█░░▀▀█░█▀▀░░░░░░
-░░░░░░░░▀▀░░░▀░░░░░░▀░░░░▀░░▀▀▀░▀▀▀░▀░▀░░▀░░▀▀▀░▀░░░░░░░░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-${NC}"
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░█▀█░█▀▄░█▀▀░█░█░░░░░░░░░█▀▄░█▀█░▀█▀░█▀▀░▀█▀░█░░░█▀▀░█▀▀░░
+░█▀█░█▀▄░█░░░█▀█░░░▄▄▄░░░█░█░█░█░░█░░█▀▀░░█░░█░░░█▀▀░▀▀█░░
+░▀░▀░▀░▀░▀▀▀░▀░▀░░░░░░░░░▀▀░░▀▀▀░░▀░░▀░░░▀▀▀░▀▀▀░▀▀▀░▀▀▀░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░█▀▄░█░█░░░░░█▀▀░█░█░▀█▀░▀█▀░█▄█░█░█░█▀▀░█▀▀░░░░░░
+░░░░░░░░░█▀▄░░█░░░░░░█▀▀░░█░░░█░░░█░░█░█░░█░░▀▀█░█▀▀░░░░░░
+░░░░░░░░░▀▀░░░▀░░░░░░▀░░░░▀░░▀▀▀░▀▀▀░▀░▀░░▀░░▀▀▀░▀░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░${NC}"
+
 # echo -e "${GREEN}
 # ░█▀█░▀█▀░█▀▄░▀█▀░░░█░█░█▄█░░░█▀▄░█▀█░▀█▀░█▀▀░▀█▀░█░░░█▀▀░█▀▀
 # ░█░█░░█░░█▀▄░░█░░░░█▄█░█░█░░░█░█░█░█░░█░░█▀▀░░█░░█░░░█▀▀░▀▀█
@@ -62,7 +79,7 @@ case "$bak" in
         read -p "Skip Backup? (y/n/Exit): " -n1 cont
         echo
         case "$cont" in
-	        "Y"|"y")	    
+	        "Y"|"y")
                 echo "Continuing without Backup 🙃."
 	        ;;
             "N"|"n")
@@ -88,7 +105,7 @@ esac
 echo "..........................................................................................."
 # Step 2: Update system and install prerequisites for AUR and git (base-devel, git)
 echo "Updating system and installing prerequisites (base-devel, git, stow)..."
-sudo pacman -Syu --noconfirm 
+sudo pacman -Syu --noconfirm
 sudo pacman -S --needed --noconfirm base-devel git stow  # Include stow early for later use
 
 # Step 3: Clone the repo if not already present
@@ -117,7 +134,7 @@ paru_install(){
         echo -e "${GREEN}PARU installed Successfully.${NC}"
     else
         echo "Paru already installed."
-        
+
     fi
 }
 
@@ -239,13 +256,14 @@ OFFICIAL_PACKAGES=(
     "brightnessctl" 		# Brightness control
     "foot"          		# Terminal
     "fish"          		# Shell
-	"mangowc-git"   		# Mango Window Manager
+    "zsh"          		# Shell
+	"hyprpolkitagent"   	# Polkit Agent for Hyprland
     "fastfetch"     		# System info
     "swaync"        		# Notifications
     "swayidle"      		# Idle management
     "waybar"        		# Status bar
     "ghostty"       		# Terminal
-    "wleave"       		# Logout menu
+    "wlogout"       		# Logout menu
     "fuzzel"        		# Launcher
 	"rofi"					# Launcher + Clipboard
     "cliphist"      		# Clipboard (community)
@@ -256,12 +274,11 @@ OFFICIAL_PACKAGES=(
     "alacritty"     		# Terminal
     "gnome-calculator" 		# Calculator
     "kitty"         		# Terminal
-    "avizo"                 # OSD Notifications
+    "posd"                 # OSD Notifications
     "xwayland-satellite"    # XWayland compat
     "tuned"                 # System tuning
     "hyprlock"              # Lock screen
     "hyprpicker"            # Color picker
-    "wooz"                  # Screenshot utility (assuming AUR/custom)
 	"mesa" 					# General Display drivers
 	"waypaper" 				# Wallpaper manager
 	"swww"					# Wallpaper package
@@ -269,12 +286,14 @@ OFFICIAL_PACKAGES=(
 	"xdg-desktop-portal-gtk" # Desktop Manager for Wayland
 	"xdg-desktop-portal-wlr" # Desktop Manager for Wayland
     "nwg-look"              # GTK Theme Manager
+    "nwg-displays"          # Display Manager for Hyprland
+    "pyprland"              # Screenshot utility (assuming AUR/custom)
 	"mousepad"				# Text Editor
-	"blueman"   			# Bluetooth Manager
+	"bluetuith"   			# Bluetooth Manager
 	"networkmanager"        # WiFi Manager
 	"network-manager-applet" # WiFi Applet for waybar
     "librewolf-bin" 		# Secure Internet Browser
-	"ungoogled-chromium-bin" # Ungoogled Chrome Browser
+	"helium-browser-bin"    # Ungoogled Chrome Browser
 	"flatpak"				# Flatpak
 	"cosmic-store"			# Cosmic Store for Flatpak
 )
@@ -298,7 +317,7 @@ echo -e "Installing All packages: ${GREEN}${OFFICIAL_PACKAGES[*]}${NC}"
 #   yay -S --needed --noconfirm "${OFFICIAL_PACKAGES[@]}"
 # elif [[ ! $REPLY =~ ^[Pp]$ ]]; then
 #   paru -S --needed --noconfirm "${OFFICIAL_PACKAGES[@]}"
-# else 
+# else
 #   paru -S --needed --noconfirm "${OFFICIAL_PACKAGES[@]}"
 # fi
 
@@ -324,13 +343,13 @@ echo "..........................................................................
 echo ""
 echo "Stowing all dotfiles from $DOTFILES_DIR..."
 
-cd ~/Mango-arch-dotfiles/stow
+cd ~/Arch-dotfiles/stow
 for dir in */; do
     package="${dir%/}"  # Remove trailing slash
     if [[ -d "$package" ]]; then
         #if [ ! "$package" = "setup.sh" ]&[ ! "$package" = "README.md" ]&[ ! "$package" = ".gitattributes" ]&[ ! "$package" = ".gitignore" ]&[ ! "$package" = "LICENSE" ]&[ ! "$package" = ".git" ]; then
          echo "Stowing $package..."
-         stow  -Rv -t '../../' --adopt "$package"
+         stow  -Rv -d -t '~/' --adopt "$package"
 	#fi
     fi
 done
@@ -346,26 +365,39 @@ echo "..........................................................................
 # Enable Power profile on start
 systemctl enable --now tuned
 
-echo ""
+echo -e "${YELLOW}
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░█▀█░█▀▄░█▀▀░█░█░░░░░░░░░█▀▄░█▀█░▀█▀░█▀▀░▀█▀░█░░░█▀▀░█▀▀░░░░░░░░
+░░░░░░█▀█░█▀▄░█░░░█▀█░░░▄▄▄░░░█░█░█░█░░█░░█▀▀░░█░░█░░░█▀▀░▀▀█░░░░░░░░
+░░░░░░▀░▀░▀░▀░▀▀▀░▀░▀░░░░░░░░░▀▀░░▀▀▀░░▀░░▀░░░▀▀▀░▀▀▀░▀▀▀░▀▀▀░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░█▀▄░█░█░░░░░█▀▀░█░█░▀█▀░▀█▀░█▄█░█░█░█▀▀░█▀▀░░░░░░░░░░░░
+░░░░░░░░░░░░░░█▀▄░░█░░░░░░█▀▀░░█░░░█░░░█░░█░█░░█░░▀▀█░█▀▀░░░░░░░░░░░░
+░░░░░░░░░░░░░░▀▀░░░▀░░░░░░▀░░░░▀░░▀▀▀░▀▀▀░▀░▀░░▀░░▀▀▀░▀░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░${NC}"
 echo -e "${GREEN}
-               ▄▖  ▗       ▄▖       ▜   ▗   
-               ▚ █▌▜▘▌▌▛▌  ▌ ▛▌▛▛▌▛▌▐ █▌▜▘█▌
-               ▄▌▙▖▐▖▙▌▙▌  ▙▖▙▌▌▌▌▙▌▐▖▙▖▐▖▙▖
-                       ▌          ▌         
+            ┏━┓┏━╸╺┳╸╻ ╻┏━┓   ┏━╸┏━┓┏┳┓┏━┓╻  ┏━╸╺┳╸┏━╸╺┳┓
+            ┗━┓┣╸  ┃ ┃ ┃┣━┛   ┃  ┃ ┃┃┃┃┣━┛┃  ┣╸  ┃ ┣╸  ┃┃
+            ┗━┛┗━╸ ╹ ┗━┛╹     ┗━╸┗━┛╹ ╹╹  ┗━╸┗━╸ ╹ ┗━╸╺┻┛
 ${NC}"
-echo "=== Post-Setup Instructions ==="
-echo "1. Change to Fish shell: chsh -s /usr/bin/fish (if needed)"
-echo "2. Neovim plugins: nvim +Lazy sync (or your plugin manager)."
-echo "3. Reboot or log out/in: Start Mango session from your display manager."
-echo "4. Verify: ls -la ~/.config | grep -E '(mango|waybar|nvim|fish)'"
-echo "5. For updates later: cd ~/dotfiles; git pull; stow -R -v */"
-echo "6. Change Wallpaper: Press Super+Alt+W to open Waypaper."
-echo "7. Download Flathub Apps using Cosmic Store (if needed)"
-echo "8. Linux Theme Store is a good place to install Dark themes"
-
-echo ""
-echo -e "${GREEN}Enjoy your new system.${NC}"
-
+echo -e "${YELLOW}  =========== + Post-Setup Instructions (Optional) + ===========${NC}"
+echo  "  1. Change to Fish shell:  chsh -s /usr/bin/fish (if needed)"
+echo  "  2. Neovim plugins:  nvim +Lazy sync (or your plugin manager)."
+echo  "  3. Reboot or log out/in: Select Hyprland in Display Manager."
+echo  "  4. Verify: ls -la ~/.config | grep -E '(mango|waybar|nvim|fish)'"
+echo  "  5. For updates later: cd ~/dotfiles; git pull; stow -R -v */"
+echo  "  6. Change Wallpaper: Press Super+Ctrl+W to open Waypaper."
+echo  "  7. Download Flathub Apps using Cosmic Store (if needed)"
+echo  "  8. Linux Theme Store is a good place to install Dark themes"
+echo -e "${GREEN}
+     ┏━╸┏┓╻ ┏┓┏━┓╻ ╻   ╻ ╻┏━┓╻ ╻   ┏┓╻┏━╸╻ ╻   ┏━┓╻ ╻┏━┓╺┳╸┏━╸┏┳┓
+     ┣╸ ┃┗┫  ┃┃ ┃┗┳┛   ┗┳┛┃ ┃┃ ┃   ┃┗┫┣╸ ┃╻┃   ┗━┓┗┳┛┗━┓ ┃ ┣╸ ┃┃┃
+     ┗━╸╹ ╹┗━┛┗━┛ ╹     ╹ ┗━┛┗━┛   ╹ ╹┗━╸┗┻┛   ┗━┛ ╹ ┗━┛ ╹ ┗━╸╹ ╹
+${NC}"
 
 
 
@@ -384,8 +416,3 @@ case "$ly" in
         echo "Skipping Ly Display Manager installation."
     ;;
 esac
-
-
-
-
-
